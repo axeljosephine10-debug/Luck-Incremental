@@ -36,7 +36,7 @@ const UPGRADES = {
                 effDesc: x => "-"+format(x),
             },{
                 desc: () => `Increase PU1's base by +0.5 every level.`,
-                cost: i => Decimal.pow(10,i).mul(1e3),
+                cost: i => Decimal.pow(10,i).mul(10),
                 bulk: i => i.div(1e3).log(10),
 
                 effect(i) {
@@ -51,7 +51,7 @@ const UPGRADES = {
                 unl: () => player.tTimes>0,
 
                 desc: () => `Previous prestige upgrades are +2.5% stronger per level.`,
-                cost: i => Decimal.pow(10,i.pow(2)).mul(1e18),
+                cost: i => Decimal.pow(1.2,i.pow(1.07)).mul(1e4),
                 bulk: i => i.div(1e18).log(10).root(2),
 
                 effect(i) {
