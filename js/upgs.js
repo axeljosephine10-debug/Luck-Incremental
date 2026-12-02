@@ -9,7 +9,7 @@ const UPGRADES = {
         ctn: [
             {
                 desc: () => `Increase luck by ${formatMult(upgradeEffect('pp',0)[0])} every level.`,
-                cost: i => Decimal.pow(3,i),
+                cost: i => Decimal.pow(1.07,i),
                 bulk: i => i.log(3),
 
                 effect(i) {
