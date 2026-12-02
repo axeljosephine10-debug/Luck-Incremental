@@ -27,7 +27,7 @@ const LUCK = {
 const RARITY_PREFIX = [
     ["Common","Uncommon","Rare",'Unique',"Epic","Legendary",'Mythic','Divine','Almighty','Phenomenal','Preeminent','Inlimitable','Exotic','Ethereal','Scarce','Superior','Astronia','Affinity','Noviax','Endre','Abyxtic'],
     ['',"Kilo","Mega","Giga",'Tera','Peta','Exa','Zetta','Yotta','Xenna','Weka','Vendeka','Uda','Tradaka','Sorta','Rinta','Quexa','Pepta','Ocha','Nena','Minga','Luma','Kema','Jretta','Iqatta','Huitta','Gatextta','Feqesa','Encsenda','Desyta','Ceanata','Bevvgta','Avta'],
-    ['','Meta','Hyper','Ultra','Omni','Mesko','Omega'],
+    ['','Meta','Hyper','Ultra','Omni','Mesko','Omega','Dank','super duper ultra yotta xenna'],
 ]
 const RP_LENS = RARITY_PREFIX.map(x=>x.length)
 
